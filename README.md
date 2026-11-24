@@ -2,7 +2,7 @@
 
 [![NuGet version](https://img.shields.io/nuget/v/Entuity.Api.svg)](https://www.nuget.org/packages/Entuity.Api/)
 
-[![Codacy Badge](https://app.codacy.com/project/badge/grade/Entuity.Api)](https://app.codacy.com/gh/panoramicdata/Entuity.Api/dashboard)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/8c9cba64de0e45b7b903a45dc7f8e061)](https://app.codacy.com/gh/panoramicdata/Entuity.Api/dashboard)
 
 # Entuity.Api
 
